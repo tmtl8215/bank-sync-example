@@ -1,0 +1,5 @@
+pattern;category;sign
+# Fictional examples. First matching rule wins. "=name" matches the exact payee.
+=example market;Groceries;
+salary;Income;+
+example market;Shopping;

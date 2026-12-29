@@ -1,0 +1,8 @@
+{
+  "application_id": "YOUR-APPLICATION-ID",
+  "private_key_path": "private_key.pem",
+  "redirect_url": "https://localhost:8000/callback",
+  "country": "FR",
+  "aspsp_name": "Your Bank",
+  "db_path": "data/bank.duckdb"
+}
